@@ -38,6 +38,19 @@ This repository holds public, checkable examples of Meeba Brain on real open-sou
 
 Each case study is an independent analysis. It is not an endorsement by the project's maintainers, and it says whether the change was merged.
 
+## Reported upstream
+
+Issues our team reported to open-source projects while reading their code, and what the maintainers did. These are reports, not Meeba Brain case studies: the case studies above show the tool's answers.
+
+| Project | What we reported | Outcome |
+|---|---|---|
+| [resilient-tech/india-compliance](https://github.com/resilient-tech/india-compliance) | [#5050](https://github.com/resilient-tech/india-compliance/issues/5050): in a GSTR-2B multi-file download, a file that returns an ignored error is skipped, and its invoices lose their 2B return period | Closed as completed via [#5047](https://github.com/resilient-tech/india-compliance/pull/5047) (merged 16 Nov 2026), backported to v15 and v16 |
+| [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | [#5022](https://github.com/ComposioHQ/composio/issues/5022): a misleading error when a custom tool's input annotation can't be resolved | Fixed by the maintainers in [#5061](https://github.com/ComposioHQ/composio/pull/5061) the next day |
+| [devtron-labs/devtron](https://github.com/devtron-labs/devtron) | Reported to the maintainers: filter-based bulk user delete applied the listing's page size of 20, so only part of the matched users were removed | Fixed in [#7067](https://github.com/devtron-labs/devtron/pull/7067) (merged 23 Oct 2026) |
+| [devtron-labs/devtron](https://github.com/devtron-labs/devtron) | [#7092](https://github.com/devtron-labs/devtron/issues/7092): `{sha}` in a custom image tag resolves to the tag name, not a commit hash, on tag-triggered webhook builds | Open |
+| [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | [#18509](https://github.com/ToolJet/ToolJet/issues/18509): workspace secrets and constants containing `$` are corrupted when resolved into data source options | Triaged by the team |
+
+
 ## Where Meeba Brain fits
 
 | If your team uses | They're good at | Meeba Brain adds |
